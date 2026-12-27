@@ -8,7 +8,7 @@ Machine Learning Engineer and Data Scientist with 6+ years of experience buildin
 
 - Machine Learning, NLP, LLMs, SLMs
 - RAG, Agentic AI, Multi-Agent Systems
-- LLM Fine-tuning, LoRA/QLoRA, SFT
+- SLM Fine-tuning, PEFT (LoRA/QLoRA), Finetuning (BERT,T5,Embedding Models)
 - ML/Agent Evaluation and RAG Evaluation
 - MLOps, Model Deployment and Monitoring
 - AWS-based ML and GenAI systems
@@ -31,15 +31,15 @@ Machine Learning Engineer and Data Scientist with 6+ years of experience buildin
 
 ### AWS
 
-`S3` `Glue` `EMR` `SageMaker` `SageMaker Pipelines` `SageMaker Endpoints` `ECS` `Bedrock` `Bedrock AgentCore` `CloudWatch`
+`S3` `Glue` `IAM` `Dynamodb` `SageMaker` `SageMaker Pipelines` `SageMaker Endpoints` `ECS` `Bedrock` `Bedrock AgentCore` `CloudWatch`
 
 ### MLOps & Engineering
 
-`MLflow` `DVC` `Docker` `Git` `GitHub Actions` `CI/CD` `FastAPI`
+`MLflow` `DVC` `Docker` `Git` `GitHub Actions`  `FastAPI`
 
 ### AI Evaluation & Optimization
 
-`Arize` `LLM Evaluation` `Agent Evaluation` `RAG Evaluation` `Benchmarking` `GEPA` `MIPRO`
+`Arize` `LLM Evaluation` `Agent Evaluation` `RAG Evaluation` `Benchmarking` `Prompt Optimization (GEPA,MIPRO)`
 
 ### Selected Projects
 
